@@ -59,6 +59,11 @@
 
         }
 
+        if (search) {
+            var initialQuery = new URLSearchParams(window.location.search).get("q");
+            if (initialQuery) search.value = initialQuery;
+        }
+
         if (search) search.addEventListener("input", applyFilters);
         filters.forEach(function (filter) {
             filter.addEventListener("change", applyFilters);
