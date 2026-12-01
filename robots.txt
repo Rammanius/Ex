@@ -1,4 +1,5 @@
 User-agent: *
-Disallow:
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://ex-cert.ru/sitemap.xml

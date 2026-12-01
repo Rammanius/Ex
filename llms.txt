@@ -1,0 +1,20 @@
+# СДС «Ex-инспекция»
+
+> Национальная система добровольной сертификации в области взрывозащиты (регистрационный номер Росстандарта РОСС RU.З3223.04ЯШН0), разработанная ООО СЦ «Эндьюренс» (ИНН 7725356818).
+
+## Основные направления сертификации
+- [О системе СДС «Ex-инспекция»](https://ex-cert.ru/about-system.html): Цели, регистрация в Росстандарте и порядок оценки соответствия.
+- [Сертификация продукции](https://ex-cert.ru/product-certification.html): Добровольная оценка Ex-оборудования, кабелей и компонентов вне области ТР ТС 012/2011.
+- [Сертификация работ и услуг](https://ex-cert.ru/services-certification.html): Оценка организаций Ex-проектирования, монтажа, ремонта, обслуживания и Ex-инспекций.
+- [Сертификация СМК](https://ex-cert.ru/qms-certification.html): Оценка систем менеджмента качества для разработчиков, производителей и эксплуатантов Ex-оборудования.
+- [Нормативная база](https://ex-cert.ru/regulatory-base.html): ГОСТ и стандарты в области взрывозащиты.
+
+## Реестры и правила
+- [Реестр органов по сертификации](https://ex-cert.ru/registry-certification-bodies.html)
+- [Реестр испытательных лабораторий](https://ex-cert.ru/registry-labs.html)
+- [Реестр учебных центров](https://ex-cert.ru/registry-training-centers.html)
+- [Реестр сертификатов на продукцию](https://ex-cert.ru/registry-product-certificates.html)
+- [Реестр сертификатов на работы и услуги](https://ex-cert.ru/registry-service-certificates.html)
+- [Реестр сертификатов СМК](https://ex-cert.ru/registry-qms-certificates.html)
+- [Правила применения знака соответствия](https://ex-cert.ru/mark-rules.html)
+- [Жалобы и апелляции](https://ex-cert.ru/appeals.html)
